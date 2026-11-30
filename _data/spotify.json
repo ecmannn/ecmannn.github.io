@@ -1,20 +1,10 @@
 {
-  "fetched_at": "2026-11-23",
+  "fetched_at": "2026-11-30",
   "month": {
     "time_range": "short_term",
     "tracks": [
       {
         "rank": 1,
-        "name": "With All That’s Left",
-        "artist": "Cold Night For Alligators",
-        "album": "With All That’s Left",
-        "album_art": "https://i.scdn.co/image/ab67616d00001e02cf23347a79204f1116d522a2",
-        "spotify_url": "https://open.spotify.com/track/6KD9gGduajZ0f0IZQS2K89",
-        "youtube_video_id": "SAx01yi5LD8",
-        "youtube_url": "https://www.youtube.com/watch?v=SAx01yi5LD8"
-      },
-      {
-        "rank": 2,
         "name": "Silent Attraction",
         "artist": "Sunborn",
         "album": "Silent Attraction",
@@ -24,7 +14,7 @@
         "youtube_url": "https://www.youtube.com/watch?v=6JaAFgLYspA"
       },
       {
-        "rank": 3,
+        "rank": 2,
         "name": "Poison Dart Frog",
         "artist": "Midwinter",
         "album": "Is There Anything You Want to Say?",
@@ -34,27 +24,17 @@
         "youtube_url": "https://www.youtube.com/watch?v=jpChGa--AVI"
       },
       {
+        "rank": 3,
+        "name": "With All That’s Left",
+        "artist": "Cold Night For Alligators",
+        "album": "With All That’s Left",
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02cf23347a79204f1116d522a2",
+        "spotify_url": "https://open.spotify.com/track/6KD9gGduajZ0f0IZQS2K89",
+        "youtube_video_id": "SAx01yi5LD8",
+        "youtube_url": "https://www.youtube.com/watch?v=SAx01yi5LD8"
+      },
+      {
         "rank": 4,
-        "name": "Changeling",
-        "artist": "Cold Night For Alligators",
-        "album": "With All That’s Left",
-        "album_art": "https://i.scdn.co/image/ab67616d00001e02cf23347a79204f1116d522a2",
-        "spotify_url": "https://open.spotify.com/track/1ZaRLZJxthNAK8iTJQsgMg",
-        "youtube_video_id": "OD7Z5Sm_5LE",
-        "youtube_url": "https://www.youtube.com/watch?v=OD7Z5Sm_5LE"
-      },
-      {
-        "rank": 5,
-        "name": "I Am Only Fear",
-        "artist": "Cold Night For Alligators",
-        "album": "With All That’s Left",
-        "album_art": "https://i.scdn.co/image/ab67616d00001e02cf23347a79204f1116d522a2",
-        "spotify_url": "https://open.spotify.com/track/05tkj5jRXB03tRD23o6MRJ",
-        "youtube_video_id": "yAWxchTwu10",
-        "youtube_url": "https://www.youtube.com/watch?v=yAWxchTwu10"
-      },
-      {
-        "rank": 6,
         "name": "split",
         "artist": "thrown",
         "album": "UNWANTED",
@@ -62,6 +42,26 @@
         "spotify_url": "https://open.spotify.com/track/6b1nyF4IrAI4d1GRmTnxAQ",
         "youtube_video_id": "L1p019wVrog",
         "youtube_url": "https://www.youtube.com/watch?v=L1p019wVrog"
+      },
+      {
+        "rank": 5,
+        "name": "critic",
+        "artist": "thrown",
+        "album": "UNWANTED",
+        "album_art": "https://i.scdn.co/image/ab67616d00001e028b6fc34b503419260f140f9c",
+        "spotify_url": "https://open.spotify.com/track/6CRHRXPKkPWaOpXJtMvgBS",
+        "youtube_video_id": "pmVyeF8Qvk4",
+        "youtube_url": "https://www.youtube.com/watch?v=pmVyeF8Qvk4"
+      },
+      {
+        "rank": 6,
+        "name": "rehearsed",
+        "artist": "thrown",
+        "album": "UNWANTED",
+        "album_art": "https://i.scdn.co/image/ab67616d00001e028b6fc34b503419260f140f9c",
+        "spotify_url": "https://open.spotify.com/track/2AVFkLZLuOxnqeEoJ8vN2H",
+        "youtube_video_id": "wO2LTe38WHU",
+        "youtube_url": "https://www.youtube.com/watch?v=wO2LTe38WHU"
       },
       {
         "rank": 7,
@@ -75,33 +75,33 @@
       },
       {
         "rank": 8,
-        "name": "critic",
-        "artist": "thrown",
-        "album": "UNWANTED",
-        "album_art": "https://i.scdn.co/image/ab67616d00001e028b6fc34b503419260f140f9c",
-        "spotify_url": "https://open.spotify.com/track/6CRHRXPKkPWaOpXJtMvgBS",
-        "youtube_video_id": "_ZEBPzETt80",
-        "youtube_url": "https://www.youtube.com/watch?v=_ZEBPzETt80"
+        "name": "Letting Go",
+        "artist": "Midwinter",
+        "album": "Is There Anything You Want to Say?",
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02cad441df90c5a5b265782f77",
+        "spotify_url": "https://open.spotify.com/track/5wZT7s6oDDAGSyfXejk8DY",
+        "youtube_video_id": "tGvV8-wWixI",
+        "youtube_url": "https://www.youtube.com/watch?v=tGvV8-wWixI"
       },
       {
         "rank": 9,
-        "name": "These Blind Spots",
-        "artist": "Cold Night For Alligators",
-        "album": "With All That’s Left",
-        "album_art": "https://i.scdn.co/image/ab67616d00001e02cf23347a79204f1116d522a2",
-        "spotify_url": "https://open.spotify.com/track/0exb0OIdlygZCn8khrZc46",
-        "youtube_video_id": "H3_FC6aEuXU",
-        "youtube_url": "https://www.youtube.com/watch?v=H3_FC6aEuXU"
+        "name": "Stay Still",
+        "artist": "Ice Sealed Eyes",
+        "album": "Tape 1: Far Away",
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02356cc4017bfc34cd8132f314",
+        "spotify_url": "https://open.spotify.com/track/4DmOY29ltxyg8uN4Ydx7Hb",
+        "youtube_video_id": "_Xsg9P0f2ng",
+        "youtube_url": "https://www.youtube.com/watch?v=_Xsg9P0f2ng"
       },
       {
         "rank": 10,
-        "name": "Dance For You",
-        "artist": "Cold Night For Alligators",
-        "album": "With All That’s Left",
-        "album_art": "https://i.scdn.co/image/ab67616d00001e02cf23347a79204f1116d522a2",
-        "spotify_url": "https://open.spotify.com/track/56O1HPR9bfVYKaUL3wANbv",
-        "youtube_video_id": "IygPm9KTHUA",
-        "youtube_url": "https://www.youtube.com/watch?v=IygPm9KTHUA"
+        "name": "Violet",
+        "artist": "Reflections",
+        "album": "Crystal Eyes",
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02cb96d3e466fbe252c4157e48",
+        "spotify_url": "https://open.spotify.com/track/6Mofiv3BlJcuzg8NYs8cqj",
+        "youtube_video_id": "86azGA4uXdQ",
+        "youtube_url": "https://www.youtube.com/watch?v=86azGA4uXdQ"
       }
     ]
   },
@@ -285,8 +285,8 @@
         "album": "A Stranger To You",
         "album_art": "https://i.scdn.co/image/ab67616d00001e022244c635d7f41716d16150df",
         "spotify_url": "https://open.spotify.com/track/6LTYK7W6hFQh3gkKMd5Afw",
-        "youtube_video_id": "4iVphzLkMB4",
-        "youtube_url": "https://www.youtube.com/watch?v=4iVphzLkMB4"
+        "youtube_video_id": "OUwxsLXuk4E",
+        "youtube_url": "https://www.youtube.com/watch?v=OUwxsLXuk4E"
       },
       {
         "rank": 19,
@@ -315,8 +315,8 @@
         "album": "Even In Arcadia",
         "album_art": "https://i.scdn.co/image/ab67616d00001e02882265cd9bdded9ea9a153b9",
         "spotify_url": "https://open.spotify.com/track/7JVAVLkkhpKOp8g4jX5Z12",
-        "youtube_video_id": "Sh2vn13Wakg",
-        "youtube_url": "https://www.youtube.com/watch?v=Sh2vn13Wakg"
+        "youtube_video_id": "DX88w8H-txo",
+        "youtube_url": "https://www.youtube.com/watch?v=DX88w8H-txo"
       },
       {
         "rank": 22,
