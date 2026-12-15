@@ -1,30 +1,10 @@
 {
-  "fetched_at": "2026-12-07",
+  "fetched_at": "2026-12-15",
   "month": {
     "time_range": "short_term",
     "tracks": [
       {
         "rank": 1,
-        "name": "Poison Dart Frog",
-        "artist": "Midwinter",
-        "album": "Is There Anything You Want to Say?",
-        "album_art": "https://i.scdn.co/image/ab67616d00001e02cad441df90c5a5b265782f77",
-        "spotify_url": "https://open.spotify.com/track/4dZVuMGI3k3D1oMIqI6jf7",
-        "youtube_video_id": "jpChGa--AVI",
-        "youtube_url": "https://www.youtube.com/watch?v=jpChGa--AVI"
-      },
-      {
-        "rank": 2,
-        "name": "Soothsayer",
-        "artist": "Above, Below",
-        "album": "I Guess It Was Nowhere",
-        "album_art": "https://i.scdn.co/image/ab67616d00001e02601b9b0073cbca7624a25fee",
-        "spotify_url": "https://open.spotify.com/track/2p8OtDHXlxMH1oG9XmBsb7",
-        "youtube_video_id": "sXpKW5RCpqA",
-        "youtube_url": "https://www.youtube.com/watch?v=sXpKW5RCpqA"
-      },
-      {
-        "rank": 3,
         "name": "v 0 y a g e r",
         "artist": "STARSET",
         "album": "r e v e l a t 1 0 n s",
@@ -32,6 +12,26 @@
         "spotify_url": "https://open.spotify.com/track/3V6DVecM6D1nDzg9XrIKBQ",
         "youtube_video_id": "nWnQ7E8Viq8",
         "youtube_url": "https://www.youtube.com/watch?v=nWnQ7E8Viq8"
+      },
+      {
+        "rank": 2,
+        "name": "[genesys]",
+        "artist": "STARSET",
+        "album": "r e v e l a t 1 0 n s",
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02a644cee2666ee3b7dab38bb9",
+        "spotify_url": "https://open.spotify.com/track/47OQkLttGWSUW23b0zdQRl",
+        "youtube_video_id": "_bZ-AmTgoO8",
+        "youtube_url": "https://www.youtube.com/watch?v=_bZ-AmTgoO8"
+      },
+      {
+        "rank": 3,
+        "name": "p a r a d 0 x 1 c",
+        "artist": "STARSET",
+        "album": "r e v e l a t 1 0 n s",
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02a644cee2666ee3b7dab38bb9",
+        "spotify_url": "https://open.spotify.com/track/28WYgQ1DaRknF7N3grOhqv",
+        "youtube_video_id": "1C_gjwKuv-E",
+        "youtube_url": "https://www.youtube.com/watch?v=1C_gjwKuv-E"
       },
       {
         "rank": 4,
@@ -45,63 +45,63 @@
       },
       {
         "rank": 5,
-        "name": "p a r a d 0 x 1 c",
+        "name": "a n n 1 h 1 l a t 1 0 n - Extended Version",
         "artist": "STARSET",
         "album": "r e v e l a t 1 0 n s",
         "album_art": "https://i.scdn.co/image/ab67616d00001e02a644cee2666ee3b7dab38bb9",
-        "spotify_url": "https://open.spotify.com/track/28WYgQ1DaRknF7N3grOhqv",
-        "youtube_video_id": "1C_gjwKuv-E",
-        "youtube_url": "https://www.youtube.com/watch?v=1C_gjwKuv-E"
+        "spotify_url": "https://open.spotify.com/track/2flHc2gjYPaZDe39hTA8zO",
+        "youtube_video_id": "e0WOjxWXkDQ",
+        "youtube_url": "https://www.youtube.com/watch?v=e0WOjxWXkDQ"
       },
       {
         "rank": 6,
-        "name": "Letting Go",
-        "artist": "Midwinter",
-        "album": "Is There Anything You Want to Say?",
-        "album_art": "https://i.scdn.co/image/ab67616d00001e02cad441df90c5a5b265782f77",
-        "spotify_url": "https://open.spotify.com/track/5wZT7s6oDDAGSyfXejk8DY",
-        "youtube_video_id": "tGvV8-wWixI",
-        "youtube_url": "https://www.youtube.com/watch?v=tGvV8-wWixI"
+        "name": "[p10neer]",
+        "artist": "STARSET",
+        "album": "r e v e l a t 1 0 n s",
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02a644cee2666ee3b7dab38bb9",
+        "spotify_url": "https://open.spotify.com/track/3K8IrCyN5EoQOnQOsNhAaJ",
+        "youtube_video_id": "mH8D-VNfgt4",
+        "youtube_url": "https://www.youtube.com/watch?v=mH8D-VNfgt4"
       },
       {
         "rank": 7,
-        "name": "With All That’s Left",
-        "artist": "Cold Night For Alligators",
-        "album": "With All That’s Left",
-        "album_art": "https://i.scdn.co/image/ab67616d00001e02cf23347a79204f1116d522a2",
-        "spotify_url": "https://open.spotify.com/track/6KD9gGduajZ0f0IZQS2K89",
-        "youtube_video_id": "SAx01yi5LD8",
-        "youtube_url": "https://www.youtube.com/watch?v=SAx01yi5LD8"
+        "name": "[purge]",
+        "artist": "STARSET",
+        "album": "r e v e l a t 1 0 n s",
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02a644cee2666ee3b7dab38bb9",
+        "spotify_url": "https://open.spotify.com/track/5ErS0EsnvSJRu2ejXWwgn5",
+        "youtube_video_id": "5Gy8XpUFl2I",
+        "youtube_url": "https://www.youtube.com/watch?v=5Gy8XpUFl2I"
       },
       {
         "rank": 8,
-        "name": "Archipelago",
-        "artist": "Exploring Birdsong",
-        "album": "Every House We Built",
-        "album_art": "https://i.scdn.co/image/ab67616d00001e024c751595c3b511b6c99f1824",
-        "spotify_url": "https://open.spotify.com/track/5dPNLk9u7KCKdfUEQc1J4h",
-        "youtube_video_id": "Wpo5xww00LA",
-        "youtube_url": "https://www.youtube.com/watch?v=Wpo5xww00LA"
+        "name": "[m00n]",
+        "artist": "STARSET",
+        "album": "r e v e l a t 1 0 n s",
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02a644cee2666ee3b7dab38bb9",
+        "spotify_url": "https://open.spotify.com/track/14hkwIq33LiGdSNu4dPkzA",
+        "youtube_video_id": "EW4b6Grlb2Y",
+        "youtube_url": "https://www.youtube.com/watch?v=EW4b6Grlb2Y"
       },
       {
         "rank": 9,
-        "name": "Theme",
-        "artist": "Loathe",
-        "album": "I Let It in and It Took Everything",
-        "album_art": "https://i.scdn.co/image/ab67616d00001e02101232ffd5af0e3c37e2c528",
-        "spotify_url": "https://open.spotify.com/track/00OxHr6A8m97br35tPrDZR",
-        "youtube_video_id": "eRrain4zwHs",
-        "youtube_url": "https://www.youtube.com/watch?v=eRrain4zwHs"
+        "name": "p e r 1 s c 0 p e",
+        "artist": "STARSET",
+        "album": "r e v e l a t 1 0 n s",
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02a644cee2666ee3b7dab38bb9",
+        "spotify_url": "https://open.spotify.com/track/6WlgNP7ylp0yPN5FPNPYPa",
+        "youtube_video_id": "tVkUy4DLXA0",
+        "youtube_url": "https://www.youtube.com/watch?v=tVkUy4DLXA0"
       },
       {
         "rank": 10,
-        "name": "Starbreather",
-        "artist": "Above, Below",
-        "album": "I Guess It Was Nowhere",
-        "album_art": "https://i.scdn.co/image/ab67616d00001e02601b9b0073cbca7624a25fee",
-        "spotify_url": "https://open.spotify.com/track/2EmOv35dL1ZOoYQo49yjk7",
-        "youtube_video_id": "Gke5aKXFcOA",
-        "youtube_url": "https://www.youtube.com/watch?v=Gke5aKXFcOA"
+        "name": "[tunnel]",
+        "artist": "STARSET",
+        "album": "r e v e l a t 1 0 n s",
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02a644cee2666ee3b7dab38bb9",
+        "spotify_url": "https://open.spotify.com/track/04UucQPNYnNNsIbpJftY0Y",
+        "youtube_video_id": "4JlSom39ISk",
+        "youtube_url": "https://www.youtube.com/watch?v=4JlSom39ISk"
       }
     ]
   },
@@ -285,8 +285,8 @@
         "album": "AMERICAN MOTOR SPORTS (420CC EDITION)",
         "album_art": "https://i.scdn.co/image/ab67616d00001e02fcf006bca01f1922127afb64",
         "spotify_url": "https://open.spotify.com/track/1u8esuXKqxbKsleihNp7wo",
-        "youtube_video_id": "wD9UdaXcV5g",
-        "youtube_url": "https://www.youtube.com/watch?v=wD9UdaXcV5g"
+        "youtube_video_id": "GmjZYP8SFqI",
+        "youtube_url": "https://www.youtube.com/watch?v=GmjZYP8SFqI"
       },
       {
         "rank": 19,
@@ -295,8 +295,8 @@
         "album": "Emergence",
         "album_art": "https://i.scdn.co/image/ab67616d00001e028da7083b2e034d220a89b4be",
         "spotify_url": "https://open.spotify.com/track/5NRpxJxtR6JkUhQS4F0um6",
-        "youtube_video_id": "JJpFTUP6fIo",
-        "youtube_url": "https://www.youtube.com/watch?v=JJpFTUP6fIo"
+        "youtube_video_id": "k3Qlm9Mk86k",
+        "youtube_url": "https://www.youtube.com/watch?v=k3Qlm9Mk86k"
       },
       {
         "rank": 20,
@@ -345,8 +345,8 @@
         "album": "King Of Terrors",
         "album_art": "https://i.scdn.co/image/ab67616d00001e021eb7db24e3908b358e76b308",
         "spotify_url": "https://open.spotify.com/track/2WvH2pmOJJv02vjZPjIYps",
-        "youtube_video_id": "5G3-wvErXHQ",
-        "youtube_url": "https://www.youtube.com/watch?v=5G3-wvErXHQ"
+        "youtube_video_id": "BiBFxKsuW8o",
+        "youtube_url": "https://www.youtube.com/watch?v=BiBFxKsuW8o"
       },
       {
         "rank": 25,
